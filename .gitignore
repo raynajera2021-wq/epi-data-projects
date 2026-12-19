@@ -1,0 +1,15 @@
+# Raw data never goes to GitHub
+data/
+*.xpt
+*.XPT
+*.zip
+*.sas7bdat
+*.parquet
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+# R
+.Rhistory
+.RData
+.Rproj.user/
